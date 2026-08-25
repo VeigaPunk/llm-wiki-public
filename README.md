@@ -1,9 +1,9 @@
-# VeigaPunk / llm-wiki (public static)
+# VeigaPunk / llm-wiki
 
 **Public static face** of the full compounding LLM Wiki.
 
 > Pattern: [Karpathy llm-wiki.md](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f)  
-> Full private vault: [VeigaPunk/llm-wiki](https://github.com/VeigaPunk/llm-wiki) (make public when ready)
+> Full private vault: `github.com/VeigaPunk/llm-wiki` (currently private)
 
 ## What this is
 
@@ -11,8 +11,8 @@ A static, browsable entry to a Karpathy-style LLM Wiki: raw sources stay immutab
 
 ## Start
 
-- Open [index.html](index.html) (or enable GitHub Pages on this repo → root)
-- Or read the mirrored [Home.md](Home.md)
+- Open https://veigapunk.github.io/llm-wiki-public/
+- Or read the mirrored [Home.md](Home.md) (raw Markdown catalog)
 
 ## Full vault structure (private source of truth)
 

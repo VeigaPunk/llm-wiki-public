@@ -2,14 +2,14 @@
 title: LLM Wiki
 branch: meta
 category: index
-last_compiled: 2026-04-04T18:30:00Z
+last_compiled: 2026-08-01T22:49:00Z
 ---
 
 # LLM Wiki
 
 Knowledge base compiled from research sessions. Each page distills raw notes, docs, and conversations into a clean, reusable reference.
 
-**Public static face.** Full interlinked vault: [VeigaPunk/llm-wiki](https://github.com/VeigaPunk/llm-wiki).
+**Public static face.** The complete interlinked vault remains private. What you see here is the public entry catalog and branch summaries.
 
 ---
 
@@ -19,7 +19,7 @@ Knowledge base compiled from research sessions. Each page distills raw notes, do
 |------|-------|
 | Total pages | 140+ |
 | Branches | gamedev, fiscal-br, karpathy, design, psychology, ai, biology, anthropology, linguistics |
-| Last compiled | 2026-04-04 |
+| Last compiled | 2026-08-01 |
 
 ---
 
@@ -47,4 +47,4 @@ AI art/audio/3D pipelines, stake-engine, Brazilian tax / NF-e / Omie.
 
 ## Meta
 
-Open the full private repo in Obsidian (or make it public + enable GitHub Pages from root) for the complete interlinked graph.
+The full private vault is not publicly accessible. This page contains only the public entry catalog and branch summaries.

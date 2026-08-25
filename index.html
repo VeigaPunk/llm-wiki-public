@@ -4,41 +4,50 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>VeigaPunk / llm-wiki</title>
-<style>
-  :root { --bg:#0d1117; --fg:#e6edf3; --muted:#8b949e; --link:#58a6ff; --card:#161b22; --border:#30363d; }
-  * { box-sizing: border-box; }
-  body { margin:0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background:var(--bg); color:var(--fg); line-height:1.55; }
-  a { color:var(--link); text-decoration:none; }
-  a:hover { text-decoration:underline; }
-  header { padding:2.5rem 1.5rem 1rem; max-width:720px; margin:0 auto; }
-  h1 { font-size:1.75rem; margin:0 0 .35rem; letter-spacing:-0.02em; }
-  .tag { display:inline-block; font-size:.75rem; color:var(--muted); border:1px solid var(--border); padding:.15rem .5rem; border-radius:999px; margin-bottom:1rem; }
-  p.lead { color:var(--muted); margin:0 0 1.5rem; }
-  main { max-width:720px; margin:0 auto; padding:0 1.5rem 3rem; }
-  .card { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:1.1rem 1.25rem; margin-bottom:.85rem; }
-  .card h2 { font-size:1rem; margin:0 0 .4rem; }
-  .card p { margin:0; font-size:.92rem; color:var(--muted); }
-  ul { margin:.4rem 0 0; padding-left:1.2rem; color:var(--muted); font-size:.9rem; }
-  footer { max-width:720px; margin:0 auto; padding:1rem 1.5rem 2.5rem; font-size:.8rem; color:var(--muted); border-top:1px solid var(--border); }
-</style>
+<meta name="description" content="Public static face of VeigaPunk's Karpathy-style LLM Wiki — a compounding markdown knowledge base.">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="canonical" href="https://veigapunk.github.io/llm-wiki-public/">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://github.com" crossorigin>
+<link rel="dns-prefetch" href="https://gist.github.com">
+<meta property="og:title" content="VeigaPunk / llm-wiki">
+<meta property="og:description" content="Public static face of a Karpathy-style LLM Wiki. Compiled once, kept current.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://veigapunk.github.io/llm-wiki-public/">
+<meta property="og:site_name" content="VeigaPunk LLM Wiki">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="VeigaPunk / llm-wiki">
+<meta name="twitter:description" content="Public static face of a Karpathy-style LLM Wiki. Compiled once, kept current.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "VeigaPunk / llm-wiki",
+  "url": "https://veigapunk.github.io/llm-wiki-public/",
+  "description": "Public static face of a Karpathy-style LLM Wiki.",
+  "publisher": { "@type": "Person", "name": "VeigaPunk" }
+}
+</script>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
+<a href="#main" class="skip-link">Skip to main content</a>
 <header>
   <span class="tag">public static · Karpathy pattern</span>
   <h1>VeigaPunk / llm-wiki</h1>
   <p class="lead">Compounding markdown knowledge base. Compiled once, kept current. Not RAG.</p>
 </header>
-<main>
+<main id="main">
   <div class="card">
-    <h2>Source of truth</h2>
-    <p>Full vault lives at <a href="https://github.com/VeigaPunk/llm-wiki">github.com/VeigaPunk/llm-wiki</a> (currently private). Toggle visibility → Public, then enable Pages from root for the complete static wiki.</p>
+    <h2>What is here</h2>
+    <p>This site hosts the public entry catalog and branch summaries for the VeigaPunk LLM Wiki. The complete interlinked vault remains private. Browse the summaries below, or open <a href="Home.html">Home</a> for the full catalog.</p>
   </div>
   <div class="card">
-    <h2><a href="Home.md">Home.md</a></h2>
-    <p>Entry catalog mirrored from the vault (140+ pages, 7+ branches).</p>
+    <h2><a href="Home.html">Home</a></h2>
+    <p>Public entry catalog and branch summaries mirrored from the vault.</p>
   </div>
   <div class="card">
-    <h2>Branches (full vault)</h2>
+    <h2>Branches</h2>
     <ul>
       <li>karpathy — builder philosophy, vibe coding, knowledge bases</li>
       <li>design — Rams, Tufte, McKinsey, Pirsig</li>
@@ -50,8 +59,10 @@
   </div>
 </main>
 <footer>
-  Pattern: <a href="https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f">Karpathy llm-wiki.md</a> ·
-  Shipped 2026-08-01 · VeigaPunk
+  <nav aria-label="External references">
+    Pattern: <a href="https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f" target="_blank" rel="noopener noreferrer">Karpathy llm-wiki.md</a> ·
+    Shipped 2026-08-01 · VeigaPunk
+  </nav>
 </footer>
 </body>
 </html>
