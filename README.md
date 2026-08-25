@@ -26,4 +26,4 @@ docs/    Process / superpowers / reports
 Branches in the full vault: gamedev · fiscal-br · karpathy · design · psychology · ai · biology · anthropology · linguistics (140+ pages).
 
 ---
-Shipped 2026-08-01 · VeigaPunk
+Updated 2026-08-25 · VeigaPunk
